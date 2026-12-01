@@ -7,10 +7,34 @@
     <loc>https://monowlith-com.github.io/learning-courses/</loc>
   </url>
   <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-biology-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-biology-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-chemistry-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-chemistry-en/</loc>
+  </url>
+  <url>
     <loc>https://monowlith-com.github.io/learning-courses-school-computer-science-de/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-school-computer-science-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-geography-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-geography-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-history-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-school-history-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-school-mathematics-de/</loc>
@@ -35,6 +59,18 @@
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-architecture-and-building-information-modeling-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-artificial-intelligence-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-artificial-intelligence-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-astronomy-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-astronomy-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-biology-de/</loc>
@@ -79,16 +115,16 @@
     <loc>https://monowlith-com.github.io/learning-courses-university-data-science-and-artificial-intelligence-en/</loc>
   </url>
   <url>
-    <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-de/</loc>
-  </url>
-  <url>
-    <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-en/</loc>
-  </url>
-  <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-and-information-technology-de/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-and-information-technology-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-electrical-engineering-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-embedded-systems-and-sensor-technology-de/</loc>
@@ -109,6 +145,24 @@
     <loc>https://monowlith-com.github.io/learning-courses-university-general-engineering-en/</loc>
   </url>
   <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-industrial-engineering-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-industrial-engineering-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-library-and-information-science-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-library-and-information-science-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-linguistics-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-linguistics-en/</loc>
+  </url>
+  <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-mathematics-de/</loc>
   </url>
   <url>
@@ -119,6 +173,12 @@
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-mechanical-engineering-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-mechatronics-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-mechatronics-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-physics-de/</loc>
