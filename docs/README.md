@@ -12,9 +12,9 @@ Knowledge and independent educational resources / Wissen und unabhängige Bildun
 
 ## Overview
 
-Monowlith brings together independent projects and educational resources. Explore Learning Courses: 32 school and university courses in mathematics, computer science, natural sciences, engineering, architecture and business, each in English and German.
+Monowlith brings together independent projects and educational resources. Explore Learning Courses: 36 school and university courses in mathematics, computer science, natural sciences, engineering, architecture, business and humanities, each in English and German.
 
-Monowlith bündelt unabhängige Projekte und Bildungsangebote. Learning Courses bietet 32 Schul- und Universitätskurse in Mathematik, Informatik, Naturwissenschaften, Ingenieurwissenschaften, Architektur und Wirtschaft, jeweils auf Deutsch und Englisch.
+Monowlith bündelt unabhängige Projekte und Bildungsangebote. Learning Courses bietet 36 Schul- und Universitätskurse in Mathematik, Informatik, Naturwissenschaften, Ingenieurwissenschaften, Architektur, Wirtschaft und Geisteswissenschaften, jeweils auf Deutsch und Englisch.
 
 ## Contents
 
