@@ -187,10 +187,28 @@
     <loc>https://monowlith-com.github.io/learning-courses-university-general-engineering-en/</loc>
   </url>
   <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-geography-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-geography-en/</loc>
+  </url>
+  <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-geology-de/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-geology-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-geophysics-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-geophysics-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-history-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-history-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-industrial-engineering-de/</loc>
@@ -209,6 +227,12 @@
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-linguistics-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-materials-science-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-materials-science-en/</loc>
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-mathematics-de/</loc>
@@ -257,5 +281,11 @@
   </url>
   <url>
     <loc>https://monowlith-com.github.io/learning-courses-university-scientific-computing-en/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-theoretical-computer-science-de/</loc>
+  </url>
+  <url>
+    <loc>https://monowlith-com.github.io/learning-courses-university-theoretical-computer-science-en/</loc>
   </url>
 </urlset>
