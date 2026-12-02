@@ -1,7 +1,23 @@
-/* Portal-only course navigation. The Reader's shared app.css is unchanged. */
-.portal-tile-info ul.portal-course-list {margin:0.65rem 0 0;padding-left:1.4rem;list-style-type:disc;list-style-position:outside}
-.portal-tile-info ul.portal-course-list > li.portal-course-entry {display:list-item;margin:0 0 1rem;padding:0;list-style-type:disc}
-.portal-tile-info h4.portal-course-name {margin:0;padding:0;border:0;font-size:1rem;font-weight:400;line-height:1.5}
-.portal-tile-info .portal-course-title {font-weight:700}
-.portal-tile-info .portal-course-languages {font-size:1rem;font-weight:400}
-.portal-tile-info p.portal-course-meta {margin:0.16rem 0 0;color:#575b63;font-size:0.9rem;font-weight:400;line-height:1.45}
+.portal-main {max-width:76rem}
+.portal-reader-link {display:inline-block;background:#245d94;color:#fff;padding:0.55rem 0.85rem;border-radius:0.35rem;font-weight:600;text-decoration:none}
+.portal-course-directory {margin:1.5rem 0}
+.portal-course-directory details {background:#fff;border:0.06rem solid #d5d7dc;border-radius:0.4rem;margin:0.65rem 0;padding:0.6rem 0.8rem}
+.portal-course-directory summary {cursor:pointer;font-weight:700;font-size:1.1rem}
+.portal-table-scroll {overflow-x:auto;max-width:100%}
+.portal-course-directory table {width:100%;min-width:30rem;max-width:none;table-layout:fixed;border-collapse:collapse;font-size:0.9rem;margin:0.5rem 0}
+.portal-course-directory .course-name {width:58%}
+.portal-course-directory .course-modules,.portal-course-directory .course-lessons {width:13%}
+.portal-course-directory .course-languages {width:16%}
+.portal-course-directory td,.portal-course-directory th {padding:0.35rem 0.55rem;text-align:left;border-bottom:0.06rem solid #d5d7dc;overflow-wrap:normal}
+.portal-course-directory td:nth-child(2),.portal-course-directory td:nth-child(3),.portal-course-directory th:nth-child(2),.portal-course-directory th:nth-child(3) {text-align:right;font-variant-numeric:tabular-nums}
+.portal-course-directory td:last-child,.portal-course-directory th:last-child {white-space:nowrap;text-align:center}
+:root[data-theme="dark"] .portal-course-directory details {background:#2b2b2b;border-color:#454545}
+:root[data-theme="dark"] .portal-course-directory td,:root[data-theme="dark"] .portal-course-directory th {border-color:#454545}
+.overview-lang-switch {white-space:nowrap;display:flex;align-items:center;gap:.3rem;font-size:.85rem}
+.overview-lang-switch a,.overview-lang-switch button {display:inline-flex;align-items:center;justify-content:center;min-width:2.1rem;height:2rem;padding:.15rem .4rem;border:.06rem solid #aeb8c4;border-radius:.35rem;background:#fff;color:#334d60;text-decoration:none;cursor:pointer;font:inherit}
+.overview-lang-switch a[aria-current=page],.overview-lang-switch button[aria-pressed=true] {font-weight:700;background:#35434b;color:#f0f3f5;border-color:#35434b;text-decoration:none}
+.overview-lang-switch a:hover,.overview-lang-switch button:hover,.overview-lang-switch a:focus-visible,.overview-lang-switch button:focus-visible {border-color:#668196;background:#e0e8ed;color:#263944;text-decoration:none}
+:root[data-theme="dark"] .overview-lang-switch a,:root[data-theme="dark"] .overview-lang-switch button {background:#313d45;border-color:#64717a;color:#d4e0ea}
+:root[data-theme="dark"] .overview-lang-switch a[aria-current=page],:root[data-theme="dark"] .overview-lang-switch button[aria-pressed=true] {background:#4b606d;border-color:#8b9da7;color:#fff}
+:root[data-theme="dark"] .overview-lang-switch a:hover,:root[data-theme="dark"] .overview-lang-switch button:hover,:root[data-theme="dark"] .overview-lang-switch a:focus-visible,:root[data-theme="dark"] .overview-lang-switch button:focus-visible {background:#42515a;color:#fff;text-decoration:none}
+:root[data-theme="dark"] .portal-reader-link {color:#fff}
