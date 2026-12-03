@@ -14,7 +14,7 @@ Knowledge and independent educational resources.
 
 [Open course overview](https://monowlith-com.github.io/learning-courses/?syslang=en&doclang=en&theme=light)
 
-Monowlith brings together independent projects and educational resources. Learning Courses offers 49 school and university courses in mathematics, computer science, natural sciences, engineering, architecture, business and humanities, each in English and German.
+Monowlith brings together independent projects and educational resources. Learning Courses offers 60 school and university courses in mathematics, computer science, natural sciences, engineering, architecture, business and humanities, each in English and German.
 
 ## Offline use
 
