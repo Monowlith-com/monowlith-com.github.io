@@ -14,7 +14,7 @@ Wissen und unabhängige Bildungsangebote.
 
 [Kursübersicht öffnen](https://monowlith-com.github.io/learning-courses/?syslang=de&doclang=de&theme=light)
 
-Monowlith bündelt unabhängige Projekte und Bildungsangebote. Learning Courses bietet 64 Schul- und Universitätskurse in Mathematik, Informatik, Naturwissenschaften, Ingenieurwissenschaften, Architektur, Wirtschaft und Geisteswissenschaften, jeweils auf Deutsch und Englisch.
+Monowlith bündelt unabhängige Projekte und Bildungsangebote. Learning Courses bietet 70 Schul- und Universitätskurse in Mathematik, Informatik, Naturwissenschaften, Ingenieurwissenschaften, Architektur, Wirtschaft und Geisteswissenschaften, jeweils auf Deutsch und Englisch.
 
 ## Offline nutzen
 
